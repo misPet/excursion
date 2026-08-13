@@ -1,0 +1,173 @@
+:root{
+    --bg: #000000;
+    --white: #ffffff;
+    --gray: #808080;
+    --aquamarine: #7FFFD4;
+    --font: Verdana, Geneva, Tahoma, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: var(--font);
+  }
+
+  body {
+    padding: 70px 24px 40px;
+  }
+
+  .wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+
+  /* ---------- Links ---------- */
+  a.cta {
+    display: inline-block;
+    color: var(--aquamarine);
+    font-size: 16px;
+    font-family: var(--font);
+    text-decoration: underline;
+  }
+
+  .center { text-align: center; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    text-align: center;
+  }
+
+  h1 {
+    font-family: var(--font);
+    font-weight: 400;
+    font-size: 50px;
+    color: var(--white);
+    line-height: 1.15;
+  }
+
+  .hero .cta {
+    margin-top: 22px;
+  }
+
+  /* ---------- Phone mockup ---------- */
+  .phone {
+    width: 280px;
+    margin: 50px auto 0;
+    background: linear-gradient(180deg, #2c2c2c 0%, #060606 100%);
+    border-radius: 46px;
+    padding: 18px 13px 22px;
+    box-shadow:
+      0 0 0 1px #000,
+      0 30px 70px rgba(0,0,0,.65);
+  }
+
+  .phone__top {
+    position: relative;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .phone__speaker {
+    width: 58px;
+    height: 5px;
+    border-radius: 3px;
+    background: #050505;
+    box-shadow: inset 0 0 0 1px #1c1c1c;
+  }
+
+  .phone__camera {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-42px);
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #050505;
+    box-shadow: inset 0 0 0 1px #262626, 0 0 3px 1px rgba(80,140,220,.25);
+  }
+
+  .phone__screen {
+    aspect-ratio: 296 / 526;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #000 url("images/waterfall.jpg") center / cover no-repeat;
+  }
+
+  .phone__home {
+    width: 42px;
+    height: 42px;
+    margin: 14px auto 0;
+    border-radius: 50%;
+    border: 2px solid #2e2e2e;
+  }
+
+  /* ---------- Section: personal travel guide ---------- */
+  .section {
+    text-align: center;
+    margin-top: 130px;
+  }
+
+  h2 {
+    font-family: var(--font);
+    font-weight: 300;
+    font-size: 42px;
+    color: var(--white);
+    line-height: 1.2;
+  }
+
+  .lede {
+    font-family: var(--font);
+    font-size: 21px;
+    color: var(--gray);
+    max-width: 780px;
+    margin: 18px auto 0;
+    line-height: 1.5;
+  }
+
+  .photo {
+    width: 100%;
+    max-width: 900px;
+    margin: 45px auto 0;
+    display: block;
+    border-radius: 2px;
+  }
+
+  /* ---------- Section: coming soon ---------- */
+  .coming-soon {
+    text-align: center;
+    margin-top: 130px;
+  }
+
+  .phone-icon {
+    display: block;
+    margin: 0 auto 26px;
+  }
+
+  .coming-soon h2 {
+    margin-bottom: 22px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    margin-top: 90px;
+    text-align: right;
+    color: var(--gray);
+    font-family: var(--font);
+    font-size: 16px;
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 640px) {
+    body { padding: 44px 20px 30px; }
+    h1 { font-size: 32px; }
+    h2 { font-size: 28px; }
+    .lede { font-size: 17px; }
+    .section, .coming-soon { margin-top: 80px; }
+    footer { margin-top: 60px; }
+    .phone { width: 220px; }
+  }
